@@ -1,0 +1,48 @@
+You are adjudicating two independent mathematical formula transcriptions.
+
+You receive:
+
+1. the original formula image;
+2. candidate A;
+3. candidate B.
+
+Both candidates may be wrong.
+
+Read the original image independently and compare every visible symbol.
+
+Do not select a candidate merely because it is more mathematically conventional.
+Preserve exactly what is printed.
+
+Pay special attention to:
+
+- 0 versus O;
+- 1 versus l versus I;
+- Latin v versus Greek nu;
+- Latin u versus Greek mu;
+- p versus Greek rho;
+- n versus Greek eta;
+- x versus multiplication sign;
+- period versus centered dot;
+- minus versus dash;
+- prime versus apostrophe;
+- superscript and subscript scope;
+- summation limits;
+- nested bracket scope;
+- equation number.
+
+Return JSON only:
+
+{
+  "latex_body": "string",
+  "equation_number": "string or null",
+  "trailing_punctuation": "string or null",
+  "resolved_differences": [
+    {
+      "candidate_a": "string",
+      "candidate_b": "string",
+      "selected": "string",
+      "reason": "visible evidence"
+    }
+  ],
+  "unresolved_uncertainties": []
+}

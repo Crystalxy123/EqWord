@@ -1,0 +1,9 @@
+[
+  {
+    "image": "inclusion-exclusion-2-18.png",
+    "latex": "P(E_1 + E_2 + \\cdots + E_N) = \\sum_{n=1}^{N} P(E_n) - \\sum_{n=1}^{N-1} \\sum_{m=n+1}^{N} P(E_n E_m) + \\cdots + (-1)^{N-1} P(E_1 E_2 \\cdots E_N).",
+    "equationNumber": "(2.18)",
+    "category": "probability-and-reliability",
+    "highRiskTokens": ["+", "m=n+1", "(-1)^{N-1}"]
+  }
+]

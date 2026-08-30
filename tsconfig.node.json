@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "target": "ES2022",
+    "types": ["node"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler"
+  },
+  "include": ["vite.config.ts", "server", "config", "src/formula/types.ts", "src/formula/normalize.ts", "src/formula/outputs.ts"],
+  "exclude": ["server/**/*.test.ts"]
+}
